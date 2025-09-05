@@ -1,0 +1,384 @@
+book,year,philosopher,mentions,period,gender
+1547 Bauldwin - A treatise of morall phylosophie.pdf,1547,Aristotle,12,ancient,male
+1547 Bauldwin - A treatise of morall phylosophie.pdf,1547,Plato,105,ancient,male
+1547 Bauldwin - A treatise of morall phylosophie.pdf,1547,Socrates,37,ancient,male
+1547 Bauldwin - A treatise of morall phylosophie.pdf,1547,Augustine,6,medieval,male
+1766_FORMEY_ConciseHistoryOfPhilosophyAndPhilosophers.txt,1766,Aristotle,66,ancient,male
+1766_FORMEY_ConciseHistoryOfPhilosophyAndPhilosophers.txt,1766,Plato,53,ancient,male
+1766_FORMEY_ConciseHistoryOfPhilosophyAndPhilosophers.txt,1766,Descartes,13,early_modern,male
+1766_FORMEY_ConciseHistoryOfPhilosophyAndPhilosophers.txt,1766,Locke,2,early_modern,male
+1766_FORMEY_ConciseHistoryOfPhilosophyAndPhilosophers.txt,1766,Hobbes,5,early_modern,male
+1766_FORMEY_ConciseHistoryOfPhilosophyAndPhilosophers.txt,1766,Socrates,19,ancient,male
+1766_FORMEY_ConciseHistoryOfPhilosophyAndPhilosophers.txt,1766,Aquinas,3,medieval,male
+1766_FORMEY_ConciseHistoryOfPhilosophyAndPhilosophers.txt,1766,Augustine,3,medieval,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Kant,101,modern,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Aristotle,165,ancient,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Plato,144,ancient,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Hegel,3,modern,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Descartes,44,early_modern,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Hume,31,early_modern,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Spinoza,35,early_modern,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Locke,33,early_modern,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Fichte,43,modern,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Hobbes,20,early_modern,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Socrates,58,ancient,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Berkeley,13,early_modern,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Schelling,40,modern,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Marx,1,modern,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Bentham,1,modern,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Aquinas,15,medieval,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Augustine,29,medieval,male
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Hypatia,4,ancient,female
+1865_SCHWEGLER_AHistory.txt,1865,Kant,136,modern,male
+1865_SCHWEGLER_AHistory.txt,1865,Aristotle,140,ancient,male
+1865_SCHWEGLER_AHistory.txt,1865,Plato,218,ancient,male
+1865_SCHWEGLER_AHistory.txt,1865,Hegel,83,modern,male
+1865_SCHWEGLER_AHistory.txt,1865,Descartes,35,early_modern,male
+1865_SCHWEGLER_AHistory.txt,1865,Hume,20,early_modern,male
+1865_SCHWEGLER_AHistory.txt,1865,Spinoza,47,early_modern,male
+1865_SCHWEGLER_AHistory.txt,1865,Locke,41,early_modern,male
+1865_SCHWEGLER_AHistory.txt,1865,Fichte,115,modern,male
+1865_SCHWEGLER_AHistory.txt,1865,Hobbes,1,early_modern,male
+1865_SCHWEGLER_AHistory.txt,1865,Socrates,140,ancient,male
+1865_SCHWEGLER_AHistory.txt,1865,Berkeley,9,early_modern,male
+1865_SCHWEGLER_AHistory.txt,1865,Schelling,105,modern,male
+1865_SCHWEGLER_AHistory.txt,1865,Aquinas,1,medieval,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Kant,56,modern,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Aristotle,213,ancient,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Plato,218,ancient,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Hegel,16,modern,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Descartes,113,early_modern,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Hume,44,early_modern,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Spinoza,76,early_modern,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Locke,81,early_modern,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Leibniz,99,early_modern,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Fichte,5,modern,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Hobbes,65,early_modern,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Socrates,106,ancient,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Berkeley,20,early_modern,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Schelling,3,modern,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Mill,4,modern,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Bentham,6,modern,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Dewey,3,contemporary,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Aquinas,5,medieval,male
+1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Augustine,94,medieval,male
+1900_HUNTER_HistoryOfPhilosophy.txt,1900,Kant,29,modern,male
+1900_HUNTER_HistoryOfPhilosophy.txt,1900,Aristotle,53,ancient,male
+1900_HUNTER_HistoryOfPhilosophy.txt,1900,Plato,63,ancient,male
+1900_HUNTER_HistoryOfPhilosophy.txt,1900,Hegel,25,modern,male
+1900_HUNTER_HistoryOfPhilosophy.txt,1900,Descartes,25,early_modern,male
+1900_HUNTER_HistoryOfPhilosophy.txt,1900,Hume,24,early_modern,male
+1900_HUNTER_HistoryOfPhilosophy.txt,1900,Spinoza,13,early_modern,male
+1900_HUNTER_HistoryOfPhilosophy.txt,1900,Locke,27,early_modern,male
+1900_HUNTER_HistoryOfPhilosophy.txt,1900,Fichte,38,modern,male
+1900_HUNTER_HistoryOfPhilosophy.txt,1900,Hobbes,15,early_modern,male
+1900_HUNTER_HistoryOfPhilosophy.txt,1900,Socrates,39,ancient,male
+1900_HUNTER_HistoryOfPhilosophy.txt,1900,Berkeley,16,early_modern,male
+1900_HUNTER_HistoryOfPhilosophy.txt,1900,Schelling,26,modern,male
+1900_HUNTER_HistoryOfPhilosophy.txt,1900,Mill,11,modern,male
+1900_HUNTER_HistoryOfPhilosophy.txt,1900,Aquinas,9,medieval,male
+1900_HUNTER_HistoryOfPhilosophy.txt,1900,Augustine,12,medieval,male
+1900_Hoffding_01.txt,1900,Kant,13,modern,male
+1900_Hoffding_01.txt,1900,Aristotle,58,ancient,male
+1900_Hoffding_01.txt,1900,Plato,32,ancient,male
+1900_Hoffding_01.txt,1900,Hegel,2,modern,male
+1900_Hoffding_01.txt,1900,Descartes,250,early_modern,male
+1900_Hoffding_01.txt,1900,Hume,128,early_modern,male
+1900_Hoffding_01.txt,1900,Spinoza,336,early_modern,male
+1900_Hoffding_01.txt,1900,Locke,145,early_modern,male
+1900_Hoffding_01.txt,1900,Leibniz,278,early_modern,male
+1900_Hoffding_01.txt,1900,Fichte,4,modern,male
+1900_Hoffding_01.txt,1900,Hobbes,238,early_modern,male
+1900_Hoffding_01.txt,1900,Socrates,5,ancient,male
+1900_Hoffding_01.txt,1900,Berkeley,58,early_modern,male
+1900_Hoffding_01.txt,1900,Schelling,1,modern,male
+1900_Hoffding_01.txt,1900,Mill,5,modern,male
+1900_Hoffding_01.txt,1900,Bentham,1,modern,male
+1900_Hoffding_01.txt,1900,Aquinas,4,medieval,male
+1900_Hoffding_01.txt,1900,Augustine,6,medieval,male
+1900_Hoffding_02.txt,1900,Kant,751,modern,male
+1900_Hoffding_02.txt,1900,Aristotle,4,ancient,male
+1900_Hoffding_02.txt,1900,Plato,22,ancient,male
+1900_Hoffding_02.txt,1900,Hegel,164,modern,male
+1900_Hoffding_02.txt,1900,Descartes,15,early_modern,male
+1900_Hoffding_02.txt,1900,Hume,68,early_modern,male
+1900_Hoffding_02.txt,1900,Spinoza,75,early_modern,male
+1900_Hoffding_02.txt,1900,Locke,17,early_modern,male
+1900_Hoffding_02.txt,1900,Leibniz,26,early_modern,male
+1900_Hoffding_02.txt,1900,Fichte,165,modern,male
+1900_Hoffding_02.txt,1900,Hobbes,8,early_modern,male
+1900_Hoffding_02.txt,1900,Socrates,4,ancient,male
+1900_Hoffding_02.txt,1900,Schelling,126,modern,male
+1900_Hoffding_02.txt,1900,Mill,318,modern,male
+1900_Hoffding_02.txt,1900,Marx,3,modern,male
+1900_Hoffding_02.txt,1900,Bentham,74,modern,male
+1901_ROGERS_AStudentsHistory.txt,1901,Kant,96,modern,male
+1901_ROGERS_AStudentsHistory.txt,1901,Aristotle,88,ancient,male
+1901_ROGERS_AStudentsHistory.txt,1901,Plato,159,ancient,male
+1901_ROGERS_AStudentsHistory.txt,1901,Hegel,83,modern,male
+1901_ROGERS_AStudentsHistory.txt,1901,Descartes,61,early_modern,male
+1901_ROGERS_AStudentsHistory.txt,1901,Hume,50,early_modern,male
+1901_ROGERS_AStudentsHistory.txt,1901,Spinoza,73,early_modern,male
+1901_ROGERS_AStudentsHistory.txt,1901,Locke,59,early_modern,male
+1901_ROGERS_AStudentsHistory.txt,1901,Leibniz,47,early_modern,male
+1901_ROGERS_AStudentsHistory.txt,1901,Fichte,20,modern,male
+1901_ROGERS_AStudentsHistory.txt,1901,Hobbes,33,early_modern,male
+1901_ROGERS_AStudentsHistory.txt,1901,Socrates,73,ancient,male
+1901_ROGERS_AStudentsHistory.txt,1901,Berkeley,36,early_modern,male
+1901_ROGERS_AStudentsHistory.txt,1901,Schelling,18,modern,male
+1901_ROGERS_AStudentsHistory.txt,1901,Mill,10,modern,male
+1901_ROGERS_AStudentsHistory.txt,1901,Russell,2,contemporary,male
+1901_ROGERS_AStudentsHistory.txt,1901,Bentham,2,modern,male
+1901_ROGERS_AStudentsHistory.txt,1901,Dewey,2,contemporary,male
+1901_ROGERS_AStudentsHistory.txt,1901,Aquinas,12,medieval,male
+1901_ROGERS_AStudentsHistory.txt,1901,Augustine,20,medieval,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Kant,140,modern,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Aristotle,401,ancient,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Plato,326,ancient,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Hegel,98,modern,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Descartes,123,early_modern,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Hume,60,early_modern,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Spinoza,99,early_modern,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Locke,70,early_modern,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Leibniz,54,early_modern,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Fichte,48,modern,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Hobbes,27,early_modern,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Socrates,138,ancient,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Berkeley,40,early_modern,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Schelling,37,modern,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Mill,36,modern,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Marx,1,modern,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Bentham,13,modern,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Peirce,2,contemporary,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Dewey,5,contemporary,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Aquinas,3,medieval,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Augustine,85,medieval,male
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Hypatia,1,ancient,female
+1903_TURNER_HistoryOfPhilosophy.txt,1903,Harriet Martineau,1,unknown,female
+1907_Arch.txt,1907,Kant,335,modern,male
+1907_Arch.txt,1907,Aristotle,152,ancient,male
+1907_Arch.txt,1907,Plato,158,ancient,male
+1907_Arch.txt,1907,Hegel,214,modern,male
+1907_Arch.txt,1907,Descartes,118,early_modern,male
+1907_Arch.txt,1907,Hume,109,early_modern,male
+1907_Arch.txt,1907,Spinoza,145,early_modern,male
+1907_Arch.txt,1907,Locke,128,early_modern,male
+1907_Arch.txt,1907,Fichte,139,modern,male
+1907_Arch.txt,1907,Hobbes,54,early_modern,male
+1907_Arch.txt,1907,Socrates,56,ancient,male
+1907_Arch.txt,1907,Berkeley,48,early_modern,male
+1907_Arch.txt,1907,Schelling,146,modern,male
+1907_Arch.txt,1907,Mill,30,modern,male
+1907_Arch.txt,1907,Nietzsche,2,modern,male
+1907_Arch.txt,1907,Bentham,12,modern,male
+1907_Arch.txt,1907,Aquinas,16,medieval,male
+1907_Arch.txt,1907,Augustine,25,medieval,male
+1907_Arch.txt,1907,Harriet Martineau,1,unknown,female
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Kant,822,modern,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Aristotle,10,ancient,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Plato,7,ancient,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Hegel,285,modern,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Descartes,370,early_modern,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Hume,412,early_modern,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Spinoza,396,early_modern,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Locke,65,early_modern,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Leibniz,335,early_modern,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Fichte,186,modern,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Hobbes,172,early_modern,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Socrates,2,ancient,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Berkeley,309,early_modern,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Schelling,150,modern,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Mill,8,modern,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Nietzsche,2,modern,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Russell,6,contemporary,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Bergson,3,contemporary,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Bentham,3,modern,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Peirce,6,contemporary,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Dewey,7,contemporary,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Augustine,3,medieval,male
+1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Mary Whiton Calkins,2,unknown,female
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Kant,5,modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Aristotle,370,ancient,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Plato,389,ancient,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Hegel,4,modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Descartes,4,early_modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Hume,2,early_modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Spinoza,2,early_modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Locke,4,early_modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Fichte,1,modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Socrates,251,ancient,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Berkeley,1,early_modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Aquinas,20,medieval,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Augustine,89,medieval,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Hypatia,3,ancient,female
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Kant,342,modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Aristotle,22,ancient,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Plato,19,ancient,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Hegel,137,modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Descartes,204,early_modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Hume,147,early_modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Spinoza,237,early_modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Locke,211,early_modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Fichte,135,modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Hobbes,126,early_modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Socrates,1,ancient,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Berkeley,140,early_modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Schelling,122,modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Mill,3,modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Nietzsche,4,modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Bentham,1,modern,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Aquinas,3,medieval,male
+1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Augustine,2,medieval,male
+1912_Benn.txt,1912,Kant,74,modern,male
+1912_Benn.txt,1912,Aristotle,35,ancient,male
+1912_Benn.txt,1912,Plato,33,ancient,male
+1912_Benn.txt,1912,Hegel,42,modern,male
+1912_Benn.txt,1912,Descartes,54,early_modern,male
+1912_Benn.txt,1912,Hume,43,early_modern,male
+1912_Benn.txt,1912,Spinoza,53,early_modern,male
+1912_Benn.txt,1912,Locke,39,early_modern,male
+1912_Benn.txt,1912,Leibniz,32,early_modern,male
+1912_Benn.txt,1912,Fichte,34,modern,male
+1912_Benn.txt,1912,Hobbes,30,early_modern,male
+1912_Benn.txt,1912,Socrates,2,ancient,male
+1912_Benn.txt,1912,Berkeley,34,early_modern,male
+1912_Benn.txt,1912,Schelling,18,modern,male
+1912_Benn.txt,1912,Mill,27,modern,male
+1912_Benn.txt,1912,Nietzsche,6,modern,male
+1912_Benn.txt,1912,Russell,2,contemporary,male
+1912_Benn.txt,1912,Bergson,4,contemporary,male
+1912_Benn.txt,1912,Bentham,3,modern,male
+1912_Benn.txt,1912,Aquinas,4,medieval,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Kant,174,modern,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Aristotle,186,ancient,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Plato,142,ancient,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Hegel,71,modern,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Descartes,95,early_modern,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Hume,80,early_modern,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Spinoza,59,early_modern,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Locke,82,early_modern,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Leibniz,70,early_modern,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Fichte,87,modern,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Hobbes,39,early_modern,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Socrates,57,ancient,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Berkeley,32,early_modern,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Schelling,61,modern,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Mill,69,modern,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Nietzsche,8,modern,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Russell,5,contemporary,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Bergson,17,contemporary,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Marx,2,modern,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Bentham,14,modern,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Peirce,1,contemporary,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Dewey,9,contemporary,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Aquinas,12,medieval,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Augustine,50,medieval,male
+1914_THILLY_AHistoryOfPhilosophy.txt,1914,Hypatia,1,ancient,female
+1915_Webb.txt,1915,Kant,137,modern,male
+1915_Webb.txt,1915,Aristotle,81,ancient,male
+1915_Webb.txt,1915,Plato,145,ancient,male
+1915_Webb.txt,1915,Hegel,29,modern,male
+1915_Webb.txt,1915,Descartes,61,early_modern,male
+1915_Webb.txt,1915,Hume,23,early_modern,male
+1915_Webb.txt,1915,Spinoza,28,early_modern,male
+1915_Webb.txt,1915,Locke,47,early_modern,male
+1915_Webb.txt,1915,Fichte,8,modern,male
+1915_Webb.txt,1915,Hobbes,12,early_modern,male
+1915_Webb.txt,1915,Socrates,55,ancient,male
+1915_Webb.txt,1915,Berkeley,28,early_modern,male
+1915_Webb.txt,1915,Schelling,7,modern,male
+1915_Webb.txt,1915,Mill,9,modern,male
+1915_Webb.txt,1915,Nietzsche,4,modern,male
+1915_Webb.txt,1915,Russell,1,contemporary,male
+1915_Webb.txt,1915,Bentham,4,modern,male
+1915_Webb.txt,1915,Aquinas,5,medieval,male
+1915_Webb.txt,1915,Augustine,10,medieval,male
+1920_Pim.txt,1920,Kant,9,modern,male
+1920_Pim.txt,1920,Aristotle,13,ancient,male
+1920_Pim.txt,1920,Plato,58,ancient,male
+1920_Pim.txt,1920,Hegel,1,modern,male
+1920_Pim.txt,1920,Descartes,1,early_modern,male
+1920_Pim.txt,1920,Hume,4,early_modern,male
+1920_Pim.txt,1920,Locke,4,early_modern,male
+1920_Pim.txt,1920,Hobbes,1,early_modern,male
+1920_Pim.txt,1920,Socrates,10,ancient,male
+1920_Pim.txt,1920,Berkeley,45,early_modern,male
+1920_Pim.txt,1920,Aquinas,6,medieval,male
+1920_Pim.txt,1920,Augustine,2,medieval,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Kant,58,modern,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Aristotle,32,ancient,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Plato,26,ancient,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Hegel,45,modern,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Descartes,58,early_modern,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Hume,166,early_modern,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Spinoza,14,early_modern,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Locke,204,early_modern,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Leibniz,18,early_modern,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Fichte,8,modern,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Hobbes,158,early_modern,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Berkeley,83,early_modern,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Schelling,6,modern,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Mill,119,modern,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Nietzsche,5,modern,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Russell,1,contemporary,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Bergson,2,contemporary,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Marx,2,modern,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Bentham,122,modern,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Aquinas,4,medieval,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Augustine,2,medieval,male
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Harriet Martineau,1,unknown,female
+1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,George Eliot,1,unknown,female
+1945_Russel.txt,1945,Kant,181,modern,male
+1945_Russel.txt,1945,Aristotle,412,ancient,male
+1945_Russel.txt,1945,Plato,547,ancient,male
+1945_Russel.txt,1945,Hegel,148,modern,male
+1945_Russel.txt,1945,Descartes,107,early_modern,male
+1945_Russel.txt,1945,Hume,138,early_modern,male
+1945_Russel.txt,1945,Spinoza,102,early_modern,male
+1945_Russel.txt,1945,Locke,237,early_modern,male
+1945_Russel.txt,1945,Leibniz,108,early_modern,male
+1945_Russel.txt,1945,Fichte,26,modern,male
+1945_Russel.txt,1945,Hobbes,88,early_modern,male
+1945_Russel.txt,1945,Socrates,233,ancient,male
+1945_Russel.txt,1945,Berkeley,52,early_modern,male
+1945_Russel.txt,1945,Schelling,1,modern,male
+1945_Russel.txt,1945,Mill,28,modern,male
+1945_Russel.txt,1945,Nietzsche,116,modern,male
+1945_Russel.txt,1945,Russell,8,contemporary,male
+1945_Russel.txt,1945,Bergson,94,contemporary,male
+1945_Russel.txt,1945,Marx,74,modern,male
+1945_Russel.txt,1945,Bentham,52,modern,male
+1945_Russel.txt,1945,Peirce,3,contemporary,male
+1945_Russel.txt,1945,Dewey,61,contemporary,male
+1945_Russel.txt,1945,Aquinas,66,medieval,male
+1945_Russel.txt,1945,Augustine,138,medieval,male
+1945_Russel.txt,1945,Hypatia,2,ancient,female
+1945_Russel.txt,1945,Theodora,4,unknown,female
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Kant,2294,modern,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Aristotle,1819,ancient,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Plato,1463,ancient,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Hegel,1456,modern,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Descartes,1069,early_modern,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Hume,1074,early_modern,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Spinoza,771,early_modern,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Locke,936,early_modern,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Leibniz,824,early_modern,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Fichte,893,modern,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Hobbes,599,early_modern,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Socrates,485,ancient,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Berkeley,564,early_modern,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Schelling,688,modern,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Mill,589,modern,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Nietzsche,473,modern,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Russell,516,contemporary,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Bergson,525,contemporary,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Marx,349,modern,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Bentham,185,modern,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Peirce,240,contemporary,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Dewey,224,contemporary,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Aquinas,329,medieval,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Augustine,550,medieval,male
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Hypatia,3,ancient,female
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,George Eliot,1,unknown,female
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Catherine of Siena,2,medieval,female
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Simone de Beauvoir,2,contemporary,female

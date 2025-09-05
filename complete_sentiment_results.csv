@@ -1,0 +1,384 @@
+book,year,philosopher,mentions,period,gender,sentiment
+1547 Bauldwin - A treatise of morall phylosophie.pdf,1547,Aristotle,12,ancient,male,0.2878916666666667
+1547 Bauldwin - A treatise of morall phylosophie.pdf,1547,Plato,105,ancient,male,0.353332380952381
+1547 Bauldwin - A treatise of morall phylosophie.pdf,1547,Socrates,37,ancient,male,0.20307837837837842
+1547 Bauldwin - A treatise of morall phylosophie.pdf,1547,Augustine,6,medieval,male,0.3765
+1766_FORMEY_ConciseHistoryOfPhilosophyAndPhilosophers.txt,1766,Aristotle,66,ancient,male,0.36839242424242424
+1766_FORMEY_ConciseHistoryOfPhilosophyAndPhilosophers.txt,1766,Plato,53,ancient,male,0.5372075471698112
+1766_FORMEY_ConciseHistoryOfPhilosophyAndPhilosophers.txt,1766,Descartes,13,early_modern,male,0.3456461538461538
+1766_FORMEY_ConciseHistoryOfPhilosophyAndPhilosophers.txt,1766,Locke,2,early_modern,male,0.27925
+1766_FORMEY_ConciseHistoryOfPhilosophyAndPhilosophers.txt,1766,Hobbes,5,early_modern,male,0.6792
+1766_FORMEY_ConciseHistoryOfPhilosophyAndPhilosophers.txt,1766,Socrates,19,ancient,male,0.36826315789473685
+1766_FORMEY_ConciseHistoryOfPhilosophyAndPhilosophers.txt,1766,Aquinas,3,medieval,male,0.6291
+1766_FORMEY_ConciseHistoryOfPhilosophyAndPhilosophers.txt,1766,Augustine,3,medieval,male,0.6904333333333333
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Kant,101,modern,male,0.0018158415841584088
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Aristotle,165,ancient,male,0.3282539393939393
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Plato,144,ancient,male,0.40724513888888886
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Hegel,3,modern,male,0.151
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Descartes,44,early_modern,male,0.33948181818181816
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Hume,31,early_modern,male,0.1408193548387097
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Spinoza,35,early_modern,male,-0.038405714285714286
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Locke,33,early_modern,male,0.26001515151515153
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Fichte,43,modern,male,0.11230465116279069
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Hobbes,20,early_modern,male,0.28519500000000003
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Socrates,58,ancient,male,0.1848706896551724
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Berkeley,13,early_modern,male,0.06884615384615383
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Schelling,40,modern,male,0.3213975
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Marx,1,modern,male,0.8271
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Bentham,1,modern,male,-0.1759
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Aquinas,15,medieval,male,-0.23193999999999998
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Augustine,29,medieval,male,0.3342965517241379
+1832_JOHNSON_AManualOfTheHistoryOfPhilosophy.txt,1832,Hypatia,4,ancient,female,0.271325
+1865_SCHWEGLER_AHistory.txt,1865,Kant,136,modern,male,0.26935882352941176
+1865_SCHWEGLER_AHistory.txt,1865,Aristotle,140,ancient,male,0.3800185714285715
+1865_SCHWEGLER_AHistory.txt,1865,Plato,218,ancient,male,0.32646146788990826
+1865_SCHWEGLER_AHistory.txt,1865,Hegel,83,modern,male,0.45848554216867476
+1865_SCHWEGLER_AHistory.txt,1865,Descartes,35,early_modern,male,0.1936857142857143
+1865_SCHWEGLER_AHistory.txt,1865,Hume,20,early_modern,male,0.020874999999999998
+1865_SCHWEGLER_AHistory.txt,1865,Spinoza,47,early_modern,male,0.3727042553191489
+1865_SCHWEGLER_AHistory.txt,1865,Locke,41,early_modern,male,0.3172780487804878
+1865_SCHWEGLER_AHistory.txt,1865,Fichte,115,modern,male,0.3502339130434783
+1865_SCHWEGLER_AHistory.txt,1865,Hobbes,1,early_modern,male,0.457
+1865_SCHWEGLER_AHistory.txt,1865,Socrates,140,ancient,male,0.27940785714285715
+1865_SCHWEGLER_AHistory.txt,1865,Berkeley,9,early_modern,male,0.4512222222222222
+1865_SCHWEGLER_AHistory.txt,1865,Schelling,105,modern,male,0.48048761904761905
+1865_SCHWEGLER_AHistory.txt,1865,Aquinas,1,medieval,male,-0.4588
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Kant,2296,modern,male,0.40416380662020907
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Aristotle,1830,ancient,male,0.4071902732240438
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Plato,1471,ancient,male,0.38861611148878317
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Hegel,1456,modern,male,0.42952657967032976
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Descartes,1069,early_modern,male,0.4918848456501404
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Hume,1075,early_modern,male,0.46792353488372096
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Spinoza,771,early_modern,male,0.6099821011673152
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Locke,936,early_modern,male,0.43275897435897437
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Leibniz,824,early_modern,male,0.5699362864077671
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Fichte,893,modern,male,0.5153405375139977
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Hobbes,599,early_modern,male,0.4609312186978297
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Socrates,486,ancient,male,0.33576316872427986
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Berkeley,564,early_modern,male,0.4648765957446809
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Schelling,688,modern,male,0.5377781976744186
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Mill,589,modern,male,0.4713521222410866
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Nietzsche,473,modern,male,0.35957716701902753
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Russell,516,contemporary,male,0.3201833333333333
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Bergson,531,contemporary,male,0.49844425612052734
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Marx,350,modern,male,0.2927514285714286
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Bentham,185,modern,male,0.416332972972973
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Peirce,240,contemporary,male,0.38282625
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Dewey,225,contemporary,male,0.4381373333333334
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Aquinas,332,medieval,male,0.4694156626506024
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Augustine,550,medieval,male,0.5545616363636364
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Hypatia,3,ancient,female,0.3877
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,George Eliot,1,unknown,female,0.8462
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Catherine of Siena,2,medieval,female,0.7705500000000001
+1993 Copleston - A History Of Philosophy I-IX.pdf,1993,Simone de Beauvoir,2,contemporary,female,0.21265000000000003
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Kant,56,modern,male,0.24253571428571427
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Aristotle,213,ancient,male,0.3999821596244131
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Plato,218,ancient,male,0.49001788990825684
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Hegel,16,modern,male,0.109475
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Descartes,113,early_modern,male,0.4605946902654868
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Hume,44,early_modern,male,0.44922954545454546
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Spinoza,76,early_modern,male,0.5283999999999999
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Locke,80,early_modern,male,0.3540975
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Leibniz,99,early_modern,male,0.5064080808080808
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Fichte,5,modern,male,0.7187000000000001
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Hobbes,65,early_modern,male,0.4685246153846154
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Socrates,106,ancient,male,0.5779962264150944
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Berkeley,20,early_modern,male,0.14117
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Schelling,3,modern,male,-0.043699999999999996
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Mill,4,modern,male,0.11739999999999998
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Bentham,6,modern,male,0.5132166666666667
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Dewey,3,contemporary,male,0.022133333333333338
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Aquinas,5,medieval,male,0.53708
+cleaned_books/cleaned_1893_WINDELBAND_AHistoryOfPhilosophy.txt,1893,Augustine,94,medieval,male,0.4496042553191488
+cleaned_books/cleaned_1900_HUNTER_HistoryOfPhilosophy.txt,1900,Kant,29,modern,male,0.5121931034482758
+cleaned_books/cleaned_1900_HUNTER_HistoryOfPhilosophy.txt,1900,Aristotle,53,ancient,male,0.4093471698113208
+cleaned_books/cleaned_1900_HUNTER_HistoryOfPhilosophy.txt,1900,Plato,63,ancient,male,0.23276031746031742
+cleaned_books/cleaned_1900_HUNTER_HistoryOfPhilosophy.txt,1900,Hegel,25,modern,male,0.5463520000000001
+cleaned_books/cleaned_1900_HUNTER_HistoryOfPhilosophy.txt,1900,Descartes,25,early_modern,male,0.440212
+cleaned_books/cleaned_1900_HUNTER_HistoryOfPhilosophy.txt,1900,Hume,25,early_modern,male,0.073056
+cleaned_books/cleaned_1900_HUNTER_HistoryOfPhilosophy.txt,1900,Spinoza,13,early_modern,male,0.743030769230769
+cleaned_books/cleaned_1900_HUNTER_HistoryOfPhilosophy.txt,1900,Locke,28,early_modern,male,0.5728107142857143
+cleaned_books/cleaned_1900_HUNTER_HistoryOfPhilosophy.txt,1900,Fichte,38,modern,male,0.5872842105263159
+cleaned_books/cleaned_1900_HUNTER_HistoryOfPhilosophy.txt,1900,Hobbes,15,early_modern,male,0.37912666666666667
+cleaned_books/cleaned_1900_HUNTER_HistoryOfPhilosophy.txt,1900,Socrates,39,ancient,male,0.19050512820512824
+cleaned_books/cleaned_1900_HUNTER_HistoryOfPhilosophy.txt,1900,Berkeley,16,early_modern,male,0.47372499999999995
+cleaned_books/cleaned_1900_HUNTER_HistoryOfPhilosophy.txt,1900,Schelling,26,modern,male,0.5263615384615383
+cleaned_books/cleaned_1900_HUNTER_HistoryOfPhilosophy.txt,1900,Mill,11,modern,male,0.47268181818181815
+cleaned_books/cleaned_1900_HUNTER_HistoryOfPhilosophy.txt,1900,Aquinas,9,medieval,male,0.2662
+cleaned_books/cleaned_1900_HUNTER_HistoryOfPhilosophy.txt,1900,Augustine,12,medieval,male,0.46649166666666675
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Kant,13,modern,male,0.47116153846153846
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Aristotle,58,ancient,male,0.4238603448275862
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Plato,32,ancient,male,0.35507500000000003
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Hegel,2,modern,male,0.8412
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Descartes,250,early_modern,male,0.3827084
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Hume,129,early_modern,male,0.3236193798449612
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Spinoza,337,early_modern,male,0.4314961424332344
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Locke,145,early_modern,male,0.5254786206896552
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Leibniz,279,early_modern,male,0.42494229390681004
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Fichte,3,modern,male,0.6674333333333333
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Hobbes,240,early_modern,male,0.33937875
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Socrates,5,ancient,male,0.11814
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Berkeley,59,early_modern,male,0.3557525423728813
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Schelling,1,modern,male,0.845
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Mill,5,modern,male,0.64306
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Bentham,1,modern,male,0.0266
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Aquinas,4,medieval,male,0.710675
+cleaned_books/cleaned_1900_Hoffding_01.txt,1900,Augustine,6,medieval,male,0.5527166666666666
+cleaned_books/cleaned_1900_Hoffding_02.txt,1900,Kant,753,modern,male,0.42303293492695887
+cleaned_books/cleaned_1900_Hoffding_02.txt,1900,Aristotle,4,ancient,male,0.38159999999999994
+cleaned_books/cleaned_1900_Hoffding_02.txt,1900,Plato,22,ancient,male,0.5539090909090909
+cleaned_books/cleaned_1900_Hoffding_02.txt,1900,Hegel,165,modern,male,0.41745818181818184
+cleaned_books/cleaned_1900_Hoffding_02.txt,1900,Descartes,15,early_modern,male,0.48238000000000003
+cleaned_books/cleaned_1900_Hoffding_02.txt,1900,Hume,68,early_modern,male,0.29550588235294106
+cleaned_books/cleaned_1900_Hoffding_02.txt,1900,Spinoza,75,early_modern,male,0.4751813333333334
+cleaned_books/cleaned_1900_Hoffding_02.txt,1900,Locke,17,early_modern,male,0.48753529411764707
+cleaned_books/cleaned_1900_Hoffding_02.txt,1900,Leibniz,26,early_modern,male,0.3554653846153846
+cleaned_books/cleaned_1900_Hoffding_02.txt,1900,Fichte,166,modern,male,0.3896572289156626
+cleaned_books/cleaned_1900_Hoffding_02.txt,1900,Hobbes,8,early_modern,male,0.40003750000000005
+cleaned_books/cleaned_1900_Hoffding_02.txt,1900,Socrates,4,ancient,male,0.689325
+cleaned_books/cleaned_1900_Hoffding_02.txt,1900,Schelling,127,modern,male,0.39921811023622045
+cleaned_books/cleaned_1900_Hoffding_02.txt,1900,Mill,319,modern,male,0.3825959247648903
+cleaned_books/cleaned_1900_Hoffding_02.txt,1900,Marx,3,modern,male,0.6903
+cleaned_books/cleaned_1900_Hoffding_02.txt,1900,Bentham,74,modern,male,0.5779040540540541
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Kant,96,modern,male,0.28620520833333335
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Aristotle,88,ancient,male,0.4546397727272727
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Plato,159,ancient,male,0.43847547169811324
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Hegel,84,modern,male,0.48008452380952393
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Descartes,61,early_modern,male,0.518060655737705
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Hume,50,early_modern,male,0.34994400000000003
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Spinoza,73,early_modern,male,0.44962328767123283
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Locke,59,early_modern,male,0.3509067796610169
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Leibniz,47,early_modern,male,0.40271489361702134
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Fichte,20,modern,male,0.46228500000000006
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Hobbes,33,early_modern,male,0.5078666666666667
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Socrates,73,ancient,male,0.35903287671232875
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Berkeley,36,early_modern,male,0.44432222222222223
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Schelling,18,modern,male,0.16971111111111112
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Mill,10,modern,male,0.7256
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Russell,2,contemporary,male,0.31015000000000004
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Bentham,2,modern,male,0.477
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Dewey,2,contemporary,male,0.4327
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Aquinas,12,medieval,male,0.5336583333333333
+cleaned_books/cleaned_1901_ROGERS_AStudentsHistory.txt,1901,Augustine,20,medieval,male,0.48019500000000015
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Kant,140,modern,male,0.29416285714285717
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Aristotle,401,ancient,male,0.2757865336658354
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Plato,326,ancient,male,0.3150082822085889
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Hegel,98,modern,male,0.3963918367346939
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Descartes,123,early_modern,male,0.37026016260162603
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Hume,60,early_modern,male,0.06836500000000001
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Spinoza,99,early_modern,male,0.37668888888888885
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Locke,70,early_modern,male,0.2660142857142857
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Leibniz,54,early_modern,male,0.4895722222222222
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Fichte,48,modern,male,0.31901666666666667
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Hobbes,27,early_modern,male,0.22468518518518518
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Socrates,138,ancient,male,0.33110217391304353
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Berkeley,40,early_modern,male,0.42350000000000004
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Schelling,37,modern,male,0.38034864864864865
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Mill,36,modern,male,0.4598222222222223
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Marx,1,modern,male,0.2411
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Bentham,13,modern,male,0.7584307692307692
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Peirce,2,contemporary,male,-0.20095
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Dewey,5,contemporary,male,0.47702
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Aquinas,3,medieval,male,0.4071
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Augustine,85,medieval,male,0.3805611764705883
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Hypatia,1,ancient,female,-0.4404
+cleaned_books/cleaned_1903_TURNER_HistoryOfPhilosophy.txt,1903,Harriet Martineau,1,unknown,female,-0.3818
+cleaned_books/cleaned_1907_Arch.txt,1907,Kant,336,modern,male,0.3724202380952381
+cleaned_books/cleaned_1907_Arch.txt,1907,Aristotle,154,ancient,male,0.412024025974026
+cleaned_books/cleaned_1907_Arch.txt,1907,Plato,160,ancient,male,0.41362125
+cleaned_books/cleaned_1907_Arch.txt,1907,Hegel,214,modern,male,0.3617733644859813
+cleaned_books/cleaned_1907_Arch.txt,1907,Descartes,118,early_modern,male,0.4347296610169492
+cleaned_books/cleaned_1907_Arch.txt,1907,Hume,109,early_modern,male,0.3529935779816513
+cleaned_books/cleaned_1907_Arch.txt,1907,Spinoza,145,early_modern,male,0.3371420689655173
+cleaned_books/cleaned_1907_Arch.txt,1907,Locke,128,early_modern,male,0.33567031249999996
+cleaned_books/cleaned_1907_Arch.txt,1907,Fichte,139,modern,male,0.41655251798561155
+cleaned_books/cleaned_1907_Arch.txt,1907,Hobbes,54,early_modern,male,0.3255277777777778
+cleaned_books/cleaned_1907_Arch.txt,1907,Socrates,57,ancient,male,0.2776807017543859
+cleaned_books/cleaned_1907_Arch.txt,1907,Berkeley,48,early_modern,male,0.34637708333333334
+cleaned_books/cleaned_1907_Arch.txt,1907,Schelling,146,modern,male,0.4777006849315069
+cleaned_books/cleaned_1907_Arch.txt,1907,Mill,30,modern,male,0.44778999999999997
+cleaned_books/cleaned_1907_Arch.txt,1907,Nietzsche,2,modern,male,0.04079999999999999
+cleaned_books/cleaned_1907_Arch.txt,1907,Bentham,12,modern,male,0.7841
+cleaned_books/cleaned_1907_Arch.txt,1907,Aquinas,16,medieval,male,0.5257999999999999
+cleaned_books/cleaned_1907_Arch.txt,1907,Augustine,25,medieval,male,0.23352799999999999
+cleaned_books/cleaned_1907_Arch.txt,1907,Harriet Martineau,1,unknown,female,0.9371
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Kant,818,modern,male,0.13362665036674817
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Aristotle,10,ancient,male,0.29673
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Plato,7,ancient,male,0.39652857142857145
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Hegel,285,modern,male,0.045448421052631575
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Descartes,370,early_modern,male,0.19485837837837838
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Hume,411,early_modern,male,0.10949708029197079
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Spinoza,395,early_modern,male,0.2465637974683544
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Locke,65,early_modern,male,0.21871538461538462
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Leibniz,335,early_modern,male,0.27587641791044776
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Fichte,184,modern,male,0.21574021739130436
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Hobbes,173,early_modern,male,0.06510173410404624
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Socrates,2,ancient,male,0.9166000000000001
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Berkeley,309,early_modern,male,0.2540385113268609
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Schelling,148,modern,male,0.1188033783783784
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Mill,8,modern,male,0.47931250000000003
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Nietzsche,2,modern,male,-0.8074
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Russell,6,contemporary,male,0.1327833333333333
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Bergson,3,contemporary,male,-0.07066666666666667
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Bentham,3,modern,male,0.4506333333333334
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Peirce,6,contemporary,male,0.28004999999999997
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Dewey,7,contemporary,male,-0.28102857142857146
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Augustine,3,medieval,male,-0.2115
+cleaned_books/cleaned_1907_CALKINS_PersistentProblemsOfPhilosophy.txt,1907,Mary Whiton Calkins,2,unknown,female,0.1936
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Kant,5,modern,male,0.08272000000000002
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Aristotle,369,ancient,male,0.37353224932249324
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Plato,389,ancient,male,0.3508982005141388
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Hegel,4,modern,male,0.07710000000000002
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Descartes,4,early_modern,male,0.56115
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Hume,2,early_modern,male,0.48385
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Spinoza,2,early_modern,male,0.49305
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Locke,4,early_modern,male,0.12712500000000002
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Fichte,1,modern,male,0.3626
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Socrates,251,ancient,male,0.4642685258964144
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Berkeley,1,early_modern,male,-0.5736
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Aquinas,20,medieval,male,0.23153
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Augustine,89,medieval,male,0.531123595505618
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol1.txt,1911,Hypatia,3,ancient,female,0.5612
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Kant,341,modern,male,0.263875073313783
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Aristotle,22,ancient,male,0.40705454545454545
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Plato,19,ancient,male,0.308421052631579
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Hegel,137,modern,male,0.3389810218978102
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Descartes,204,early_modern,male,0.39244999999999997
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Hume,146,early_modern,male,0.08305890410958904
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Spinoza,237,early_modern,male,0.44008016877637135
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Locke,209,early_modern,male,0.29230430622009573
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Fichte,134,modern,male,0.4786962686567164
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Hobbes,124,early_modern,male,0.23191048387096777
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Socrates,1,ancient,male,0.6486
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Berkeley,139,early_modern,male,0.28555251798561154
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Schelling,121,modern,male,0.6098694214876033
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Mill,3,modern,male,0.29740000000000005
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Nietzsche,4,modern,male,0.20725
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Bentham,1,modern,male,0.7003
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Aquinas,3,medieval,male,0.48566666666666675
+cleaned_books/cleaned_1911_CUSHMAN_BeginnersHistoryOfPhilosophy_Vol2.txt,1911,Augustine,2,medieval,male,0.69205
+cleaned_books/cleaned_1912_Benn.txt,1912,Kant,75,modern,male,0.45077866666666666
+cleaned_books/cleaned_1912_Benn.txt,1912,Aristotle,35,ancient,male,0.2826657142857143
+cleaned_books/cleaned_1912_Benn.txt,1912,Plato,33,ancient,male,0.49059696969696964
+cleaned_books/cleaned_1912_Benn.txt,1912,Hegel,42,modern,male,0.47765952380952376
+cleaned_books/cleaned_1912_Benn.txt,1912,Descartes,55,early_modern,male,0.4663090909090909
+cleaned_books/cleaned_1912_Benn.txt,1912,Hume,44,early_modern,male,0.4731045454545454
+cleaned_books/cleaned_1912_Benn.txt,1912,Spinoza,54,early_modern,male,0.3438481481481482
+cleaned_books/cleaned_1912_Benn.txt,1912,Locke,39,early_modern,male,0.2874589743589744
+cleaned_books/cleaned_1912_Benn.txt,1912,Leibniz,32,early_modern,male,0.43204375
+cleaned_books/cleaned_1912_Benn.txt,1912,Fichte,34,modern,male,0.5101
+cleaned_books/cleaned_1912_Benn.txt,1912,Hobbes,30,early_modern,male,0.23642333333333332
+cleaned_books/cleaned_1912_Benn.txt,1912,Socrates,2,ancient,male,0.259
+cleaned_books/cleaned_1912_Benn.txt,1912,Berkeley,34,early_modern,male,0.4470941176470588
+cleaned_books/cleaned_1912_Benn.txt,1912,Schelling,18,modern,male,0.5312388888888888
+cleaned_books/cleaned_1912_Benn.txt,1912,Mill,27,modern,male,0.6201259259259259
+cleaned_books/cleaned_1912_Benn.txt,1912,Nietzsche,6,modern,male,-0.13271666666666668
+cleaned_books/cleaned_1912_Benn.txt,1912,Russell,2,contemporary,male,-0.3825
+cleaned_books/cleaned_1912_Benn.txt,1912,Bergson,4,contemporary,male,0.3951
+cleaned_books/cleaned_1912_Benn.txt,1912,Bentham,3,modern,male,0.14196666666666666
+cleaned_books/cleaned_1912_Benn.txt,1912,Aquinas,4,medieval,male,0.141025
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Kant,174,modern,male,0.27774885057471266
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Aristotle,186,ancient,male,0.4083978494623656
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Plato,142,ancient,male,0.4793781690140845
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Hegel,71,modern,male,0.374330985915493
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Descartes,95,early_modern,male,0.3788547368421052
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Hume,79,early_modern,male,0.27748987341772163
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Spinoza,59,early_modern,male,0.41857627118644064
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Locke,82,early_modern,male,0.4403524390243903
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Leibniz,70,early_modern,male,0.3262285714285714
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Fichte,87,modern,male,0.47965977011494254
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Hobbes,38,early_modern,male,0.3713236842105263
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Socrates,57,ancient,male,0.3853736842105263
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Berkeley,32,early_modern,male,0.179078125
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Schelling,61,modern,male,0.5608327868852458
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Mill,69,modern,male,0.4142550724637681
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Nietzsche,9,modern,male,0.36476666666666663
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Russell,5,contemporary,male,-0.25392000000000003
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Bergson,17,contemporary,male,0.5911647058823529
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Marx,2,modern,male,-0.16770000000000002
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Bentham,14,modern,male,0.8590357142857143
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Peirce,1,contemporary,male,-0.1531
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Dewey,9,contemporary,male,0.319
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Aquinas,13,medieval,male,0.7497153846153846
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Augustine,50,medieval,male,0.68472
+cleaned_books/cleaned_1914_THILLY_AHistoryOfPhilosophy.txt,1914,Hypatia,1,ancient,female,0.5859
+cleaned_books/cleaned_1915_Webb.txt,1915,Kant,139,modern,male,0.40638129496402875
+cleaned_books/cleaned_1915_Webb.txt,1915,Aristotle,83,ancient,male,0.5918240963855421
+cleaned_books/cleaned_1915_Webb.txt,1915,Plato,148,ancient,male,0.47116351351351343
+cleaned_books/cleaned_1915_Webb.txt,1915,Hegel,29,modern,male,0.4361620689655172
+cleaned_books/cleaned_1915_Webb.txt,1915,Descartes,62,early_modern,male,0.4140903225806451
+cleaned_books/cleaned_1915_Webb.txt,1915,Hume,23,early_modern,male,0.19892608695652175
+cleaned_books/cleaned_1915_Webb.txt,1915,Spinoza,28,early_modern,male,0.600075
+cleaned_books/cleaned_1915_Webb.txt,1915,Locke,48,early_modern,male,0.4028583333333334
+cleaned_books/cleaned_1915_Webb.txt,1915,Fichte,8,modern,male,0.24627500000000002
+cleaned_books/cleaned_1915_Webb.txt,1915,Hobbes,12,early_modern,male,0.5869166666666666
+cleaned_books/cleaned_1915_Webb.txt,1915,Socrates,55,ancient,male,0.4962072727272728
+cleaned_books/cleaned_1915_Webb.txt,1915,Berkeley,28,early_modern,male,0.2441142857142857
+cleaned_books/cleaned_1915_Webb.txt,1915,Schelling,7,modern,male,0.36372857142857146
+cleaned_books/cleaned_1915_Webb.txt,1915,Mill,9,modern,male,0.28903333333333336
+cleaned_books/cleaned_1915_Webb.txt,1915,Nietzsche,4,modern,male,0.37975000000000003
+cleaned_books/cleaned_1915_Webb.txt,1915,Russell,1,contemporary,male,-0.2103
+cleaned_books/cleaned_1915_Webb.txt,1915,Bentham,4,modern,male,0.2472
+cleaned_books/cleaned_1915_Webb.txt,1915,Aquinas,5,medieval,male,0.77946
+cleaned_books/cleaned_1915_Webb.txt,1915,Augustine,10,medieval,male,0.5583199999999999
+cleaned_books/cleaned_1920_Pim.txt,1920,Kant,9,modern,male,0.7502666666666666
+cleaned_books/cleaned_1920_Pim.txt,1920,Aristotle,13,ancient,male,0.5033307692307691
+cleaned_books/cleaned_1920_Pim.txt,1920,Plato,58,ancient,male,0.38003620689655176
+cleaned_books/cleaned_1920_Pim.txt,1920,Hegel,1,modern,male,0.9136
+cleaned_books/cleaned_1920_Pim.txt,1920,Descartes,1,early_modern,male,-0.2799
+cleaned_books/cleaned_1920_Pim.txt,1920,Hume,4,early_modern,male,0.589525
+cleaned_books/cleaned_1920_Pim.txt,1920,Locke,4,early_modern,male,0.22097499999999998
+cleaned_books/cleaned_1920_Pim.txt,1920,Hobbes,1,early_modern,male,0.7845
+cleaned_books/cleaned_1920_Pim.txt,1920,Socrates,10,ancient,male,0.67971
+cleaned_books/cleaned_1920_Pim.txt,1920,Berkeley,45,early_modern,male,0.41063111111111106
+cleaned_books/cleaned_1920_Pim.txt,1920,Aquinas,6,medieval,male,0.7268833333333333
+cleaned_books/cleaned_1920_Pim.txt,1920,Augustine,2,medieval,male,0.9161
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Kant,59,modern,male,0.09318474576271184
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Aristotle,32,ancient,male,0.270575
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Plato,26,ancient,male,0.22535384615384613
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Hegel,45,modern,male,0.3078911111111111
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Descartes,58,early_modern,male,0.2274
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Hume,167,early_modern,male,0.2741688622754491
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Spinoza,14,early_modern,male,-0.0034214285714285688
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Locke,204,early_modern,male,0.22783970588235292
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Leibniz,18,early_modern,male,0.2888666666666666
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Fichte,8,modern,male,0.051225
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Hobbes,158,early_modern,male,0.25413227848101266
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Berkeley,83,early_modern,male,0.3853060240963856
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Schelling,6,modern,male,-0.47116666666666673
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Mill,118,modern,male,0.41016101694915247
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Nietzsche,5,modern,male,0.24216000000000001
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Russell,1,contemporary,male,0.4767
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Bergson,2,contemporary,male,0.1594
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Marx,2,modern,male,-0.39875000000000005
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Bentham,122,modern,male,0.45099754098360656
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Aquinas,4,medieval,male,0.7893000000000001
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Augustine,2,medieval,male,0.6033000000000001
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,Harriet Martineau,1,unknown,female,0.6729
+cleaned_books/cleaned_1920_SORLEY_AHistoryOfEnglishPhilosophy.txt,1920,George Eliot,1,unknown,female,0.0
+cleaned_books/cleaned_1945_Russel.txt,1945,Kant,181,modern,male,0.29981823204419894
+cleaned_books/cleaned_1945_Russel.txt,1945,Aristotle,412,ancient,male,0.26471674757281555
+cleaned_books/cleaned_1945_Russel.txt,1945,Plato,553,ancient,male,0.29399837251356237
+cleaned_books/cleaned_1945_Russel.txt,1945,Hegel,149,modern,male,0.2934852348993288
+cleaned_books/cleaned_1945_Russel.txt,1945,Descartes,113,early_modern,male,0.1896548672566372
+cleaned_books/cleaned_1945_Russel.txt,1945,Hume,138,early_modern,male,0.025942028985507255
+cleaned_books/cleaned_1945_Russel.txt,1945,Spinoza,109,early_modern,male,0.22693302752293573
+cleaned_books/cleaned_1945_Russel.txt,1945,Locke,237,early_modern,male,0.3026194092827004
+cleaned_books/cleaned_1945_Russel.txt,1945,Leibniz,117,early_modern,male,0.15544358974358977
+cleaned_books/cleaned_1945_Russel.txt,1945,Fichte,26,modern,male,0.2762038461538462
+cleaned_books/cleaned_1945_Russel.txt,1945,Hobbes,88,early_modern,male,0.1257034090909091
+cleaned_books/cleaned_1945_Russel.txt,1945,Socrates,240,ancient,male,0.11694958333333334
+cleaned_books/cleaned_1945_Russel.txt,1945,Berkeley,58,early_modern,male,-0.048100000000000004
+cleaned_books/cleaned_1945_Russel.txt,1945,Schelling,1,modern,male,0.609
+cleaned_books/cleaned_1945_Russel.txt,1945,Mill,28,modern,male,0.32650714285714283
+cleaned_books/cleaned_1945_Russel.txt,1945,Nietzsche,121,modern,male,0.4060561983471074
+cleaned_books/cleaned_1945_Russel.txt,1945,Russell,9,contemporary,male,0.6978000000000001
+cleaned_books/cleaned_1945_Russel.txt,1945,Bergson,103,contemporary,male,0.19975242718446606
+cleaned_books/cleaned_1945_Russel.txt,1945,Marx,79,modern,male,0.36154050632911394
+cleaned_books/cleaned_1945_Russel.txt,1945,Bentham,52,modern,male,0.5356384615384615
+cleaned_books/cleaned_1945_Russel.txt,1945,Peirce,3,contemporary,male,0.3818333333333334
+cleaned_books/cleaned_1945_Russel.txt,1945,Dewey,67,contemporary,male,0.23789402985074626
+cleaned_books/cleaned_1945_Russel.txt,1945,Aquinas,71,medieval,male,0.1544943661971831
+cleaned_books/cleaned_1945_Russel.txt,1945,Augustine,138,medieval,male,0.203095652173913
+cleaned_books/cleaned_1945_Russel.txt,1945,Hypatia,2,ancient,female,0.21575
+cleaned_books/cleaned_1945_Russel.txt,1945,Theodora,4,unknown,female,0.24289999999999998
